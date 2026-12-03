@@ -1,206 +1,150 @@
 <!--
-  Professional GitHub Profile README
-  Profile: Palla Siva Sai
+  Palla Siva Sai | GitHub Profile
+  A focused profile for Google Cloud, infrastructure operations and cybersecurity.
 -->
 
 <div align="center">
 
-# Palla Siva Sai
+# PALLA SIVA SAI
 
-### Google Cloud | Cloud Infrastructure | Cloud Operations | Cybersecurity
+### CLOUD • INFRASTRUCTURE • SECURITY
 
-**MCA (Cyber Security) | Aspiring Google Cloud Engineer**
+**Aspiring Google Cloud Engineer**  
+MCA — Cyber Security
 
-I build practical knowledge in cloud infrastructure, secure systems, networking, and software development through hands-on learning and project work.
+Building a strong foundation in Google Cloud infrastructure, cloud operations, networking, and security through structured learning and hands-on technical projects.
 
 <p>
-  <a href="https://github.com/psivasai-dev">
-    <img src="https://img.shields.io/badge/GitHub-psivasai--dev-181717?style=for-the-badge&logo=github" alt="GitHub"/>
-  </a>
-  <a href="https://www.linkedin.com/in/pallasivasai/">
-    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin" alt="LinkedIn"/>
-  </a>
-  <a href="mailto:psairabel143@gmail.com">
-    <img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
-  </a>
+  <a href="https://www.linkedin.com/in/pallasivasai/"><img src="https://img.shields.io/badge/LINKEDIN-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+  <a href="https://www.skills.google/public_profiles/79b60659-bb15-42dd-852a-9ba427a0158c"><img src="https://img.shields.io/badge/GOOGLE_CLOUD-Skills_Profile-4285F4?style=flat-square&logo=googlecloud&logoColor=white" alt="Google Cloud Skills Boost"></a>
+  <a href="mailto:imsivasai01@gmail.com"><img src="https://img.shields.io/badge/EMAIL-Contact-EA4335?style=flat-square&logo=gmail&logoColor=white" alt="Email"></a>
 </p>
 
 </div>
 
 ---
 
-## 👨‍💻 About Me
+## PROFILE
 
-Hello! I'm **Palla Siva Sai**, a postgraduate in **Computer Applications with a specialization in Cyber Security**. I am interested in building a career in **Google Cloud Engineering, Cloud Support, and Cloud Operations**.
+I’m **Palla Siva Sai**, an MCA graduate specializing in **Cyber Security**, with a career focus on **Google Cloud Engineering, Cloud Support, and Cloud Operations**.
 
-My learning and project experience bring together cloud platforms, infrastructure fundamentals, networking, identity and access management, cybersecurity, programming, and database development. I enjoy exploring how cloud services work, configuring resources, understanding access controls, and troubleshooting technical issues.
+My technical interests sit at the intersection of cloud infrastructure and security: understanding how compute, storage, identity, and network resources work together; how cloud environments are monitored; and how access and configuration issues can be investigated systematically.
 
-I believe in learning by doing. I strengthen my technical foundation through practical cloud exercises, development projects, and continuous learning. I am especially interested in the operational side of cloud computing: deploying and managing resources, monitoring systems, understanding network connectivity, and applying security best practices.
+I approach learning through practical exercises and projects. Alongside Google Cloud, my background includes Python, SQL, database design, machine learning, and cybersecurity. I’m looking to grow in a team where I can apply these fundamentals, learn sound operational practices, and take on increasing responsibility for reliable and secure cloud environments.
 
-**Career interests:** Google Cloud Engineer · Cloud Support Engineer · Cloud Operations Engineer · Cloud Infrastructure Engineer
+**Career direction**  
+Google Cloud Engineer · Cloud Support Engineer · Cloud Operations Engineer · Cloud Infrastructure Engineer
 
-## ☁️ Cloud & Technical Skills
+## GOOGLE CLOUD PLATFORM
 
-### Google Cloud Platform
+My current GCP learning and hands-on practice are centered on the core building blocks of cloud infrastructure.
 
-- **Compute:** Compute Engine, virtual machine fundamentals, instance configuration
-- **Storage:** Cloud Storage, bucket and object storage fundamentals
-- **Identity & Access:** Identity and Access Management (IAM), roles, permissions, access control
-- **Networking:** Virtual Private Cloud (VPC), subnets, IP addressing, firewall rules, network fundamentals
-- **Application & Data Services:** Cloud Run, Cloud SQL, BigQuery
-- **Operations:** Google Cloud Console, Cloud Monitoring, Cloud Logging, resource configuration, and troubleshooting fundamentals
+| Domain | Services & skills |
+|---|---|
+| **Compute** | Compute Engine, virtual machines, instance configuration and management |
+| **Storage** | Cloud Storage, buckets, object storage fundamentals |
+| **Identity & access** | IAM, roles, permissions, access management |
+| **Networking** | VPC networks, subnets, IP addressing, firewall rules, connectivity fundamentals |
+| **Application services** | Cloud Run |
+| **Managed databases** | Cloud SQL |
+| **Analytics** | BigQuery |
+| **Cloud operations** | Google Cloud Console, Cloud Monitoring, Cloud Logging, resource management, deployment fundamentals and troubleshooting |
 
-### Programming & Development
+### Cloud operations foundation
 
-- **Programming:** Python, SQL, JavaScript
-- **Web Technologies:** HTML5, CSS3
-- **Databases:** Relational database concepts, database design, SQL queries, triggers, stored procedures, and transaction management
-- **Tools:** Git, GitHub, Postman, Visual Studio Code
+- **Resource administration:** understanding and managing compute, storage, network, and cloud resources.
+- **Access control:** applying IAM concepts and understanding least-privilege access.
+- **Network fundamentals:** working with VPC concepts, subnetting, firewall rules, and connectivity.
+- **Observability:** using monitoring metrics and logs as starting points for investigation.
+- **Operational support:** approaching configuration issues and troubleshooting in a structured way.
+- **Security mindset:** considering access boundaries, secure configurations, and cloud resource protection.
 
-### Areas of Interest
+<sub>These skills reflect my current learning and practical exposure; I continue to deepen them through Google Cloud Skills Boost and independent practice.</sub>
 
-- Cloud infrastructure provisioning and management
-- Cloud operations, monitoring, and troubleshooting
-- Cloud networking and connectivity
-- Identity and access management
-- Cybersecurity and network threat detection
-- Database design and transaction reliability
+## TECHNICAL TOOLKIT
 
----
+| Area | Skills |
+|---|---|
+| **Google Cloud** | Compute Engine · Cloud Storage · IAM · VPC · Cloud Run · Cloud SQL · BigQuery · Cloud Console |
+| **Cloud operations** | Monitoring · Logging · Resource management · Deployment fundamentals · Troubleshooting |
+| **Programming** | Python · SQL · JavaScript |
+| **Web fundamentals** | HTML · CSS |
+| **Databases** | MySQL · Relational database design · SQL queries · Triggers · Stored procedures · Transaction management |
+| **Security** | Cybersecurity fundamentals · Network threat detection · Access control · Cryptography fundamentals |
+| **Tools** | Git · GitHub · Visual Studio Code |
 
-## 💼 Experience
+## SELECTED PROJECT WORK
+
+### BankEase — Banking & Transaction Management
+**MySQL · SQL · Database Design**
+
+A banking application project focused on structured data management and reliable transaction workflows.
+
+- Designed a relational database with **10+ tables**.
+- Worked with **1,000+ simulated transactions**.
+- Used SQL triggers and stored procedures to support database operations.
+- Applied transaction-management concepts, including ACID properties and data consistency.
+
+### NetShield — DDoS Detection
+**Python · Machine Learning · Cybersecurity**
+
+A project exploring machine-learning techniques to identify potentially malicious network traffic.
+
+- Reported **99.82% classification accuracy** in the project's evaluation.
+- Explored classification models and an ensemble/voting approach.
+- Applied network traffic analysis to a practical cybersecurity use case.
+
+[Explore the NetShield source code](https://github.com/pallasivasai/SAI_Algorithm_To_Detecting_DDoS_Attacks)
+
+## PROFESSIONAL EXPERIENCE
 
 ### Software Engineer Intern — Abhyaz
 
-**Focus: Google Cloud and cloud infrastructure fundamentals**
+This internship contributed to my software engineering experience and strengthened my approach to learning, building, and solving technical problems in a professional environment.
 
-During my internship, I gained practical exposure to Google Cloud resources and foundational cloud operations.
+## EDUCATION
 
-- Worked with Google Cloud services including **Compute Engine** and **Cloud Storage**.
-- Practised virtual machine and cloud storage configuration.
-- Explored **IAM roles and permissions** to understand secure access to cloud resources.
-- Worked with **VPC networking concepts** and firewall rules.
-- Learned resource configuration and the importance of reviewing logs while investigating technical issues.
-- Strengthened my understanding of cloud infrastructure and day-to-day cloud support activities.
+**Master of Computer Applications (MCA) — Cyber Security**  
+Koneru Lakshmaiah Education Foundation (KLEF) · 2023–2025
 
-This experience helped me connect cloud concepts with practical resource configuration, access management, and troubleshooting workflows.
+**Bachelor of Science (B.Sc.) — Computer Science**  
+Chaitanya Bharathi Degree College · 2017–2022
 
----
+## ACHIEVEMENTS & LEARNING
 
-## 🚀 Projects
+- **Top 100 Contributor** — GirlScript Summer of Code (GSSOC'24).
+- **Google Cloud Skills Boost** — cloud learning paths and hands-on skill development.
+- **Microsoft Azure Cloud Skill Challenge** — cloud learning achievement.
 
-### 1. BankEase — Banking Web Application
+### Google Cloud learning profile
 
-**Focus:** Database Design · SQL · Transaction Management
+I use Google Cloud Skills Boost to reinforce concepts through guided learning and practical labs, with a focus on compute, storage, IAM, networking, and cloud operations.
 
-BankEase is a banking application project focused on account-related operations and transaction workflows. The project helped me apply relational database concepts to a practical application scenario, with particular attention to consistency and transaction handling.
+[View Google Cloud Skills Boost profile](https://www.skills.google/public_profiles/79b60659-bb15-42dd-852a-9ba427a0158c)
 
-**Key work and highlights**
+## CURRENT LEARNING PRIORITIES
 
-- Designed a relational database structure with **10+ tables**.
-- Built and tested workflows using **1,000+ simulated transactions**.
-- Used SQL triggers and stored procedures to support database operations.
-- Worked on transaction validation and reversal workflows.
-- Applied database concepts related to ACID properties and data consistency.
+- Strengthening practical knowledge of GCP compute, storage, networking, and IAM.
+- Building confidence with Cloud Monitoring, Cloud Logging, and troubleshooting workflows.
+- Understanding secure cloud architecture and resource configuration.
+- Improving Python and SQL for automation and technical problem-solving.
+- Creating practical projects that demonstrate cloud and cybersecurity fundamentals.
 
-**Technology focus:** MySQL / SQL, relational database design, triggers, stored procedures, transaction management.
+## CONNECT
 
-**Project:** [Explore BankEase](https://saibank.lovable.app/)
+I’m interested in connecting with cloud engineers, infrastructure teams, technology communities, and professionals working across cloud support, operations, and security.
 
-### 2. NetShield — DDoS Attack Detection
-
-**Focus:** Cybersecurity · Machine Learning · Network Traffic Classification
-
-NetShield is a machine-learning project developed to explore the detection and classification of Distributed Denial-of-Service (DDoS) attacks using network traffic data.
-
-**Key work and highlights**
-
-- Achieved **99.82% classification accuracy** in the project's evaluation.
-- Explored multiple machine-learning algorithms for network traffic classification.
-- Evaluated Decision Tree, Random Forest, K-Nearest Neighbors (KNN), Support Vector Machine (SVM), Gradient Boosting, and Neural Network models.
-- Developed a voting-classifier approach to help identify potentially malicious network traffic.
-- Applied machine-learning concepts to a practical cybersecurity problem.
-
-**Technology focus:** Python, machine learning, classification algorithms, network traffic analysis.
-
-**Source code:** [View NetShield on GitHub](https://github.com/pallasivasai/SAI_Algorithm_To_Detecting_DDoS_Attacks)
-
----
-
-## 🎓 Education
-
-### Master of Computer Applications (MCA) — Cyber Security
-**Koneru Lakshmaiah Education Foundation (KLEF)**  
-2023 – 2025
-
-Postgraduate study focused on computer applications and cybersecurity.
-
-### Bachelor of Science (B.Sc.) — Computer Science
-**Chaitanya Bharathi Degree College**  
-2017 – 2022
-
-Undergraduate foundation in computer science.
-
----
-
-## 🏆 Achievements
-
-- **Top 100 Contributor — GirlScript Summer of Code (GSSOC'24).**
-- **Winner — Google Cloud Skills Boost challenge.**
-- **Winner — Microsoft Azure Cloud Skill Challenge.**
-
----
-
-## 📚 Google Cloud Learning
-
-I continuously develop my cloud knowledge through hands-on learning and practical exercises on Google Cloud Skills Boost.
-
-**Topics explored**
-
-- Compute Engine and virtual machine fundamentals
-- Cloud Storage
-- IAM roles and permissions
-- VPC networks and firewall rules
-- Cloud Run and Cloud SQL
-- BigQuery
-- Cloud Logging and Cloud Monitoring
-
-[View my Google Cloud Skills Boost public profile](https://www.skills.google/public_profiles/79b60659-bb15-42dd-852a-9ba427a0158c)
-
----
-
-## 🎯 Current Focus & Career Goals
-
-I am focused on strengthening the practical skills required for entry-level cloud engineering and cloud operations roles.
-
-- Deepening my understanding of Google Cloud services and infrastructure.
-- Improving cloud networking, IAM, and security fundamentals.
-- Practising resource configuration, monitoring, and troubleshooting.
-- Developing Python and SQL skills for technical problem-solving.
-- Building projects that demonstrate practical cloud and cybersecurity knowledge.
-
-I am interested in opportunities where I can contribute, learn from experienced teams, and grow in **Google Cloud, Cloud Support, Cloud Operations, and Cloud Infrastructure**.
-
----
-
-## 🤝 Let's Connect
-
-I welcome opportunities to connect with cloud professionals, developers, recruiters, and technology communities.
-
-| Contact | Details |
-|---|---|
-| **Email** | [psairabel143@gmail.com](mailto:psairabel143@gmail.com) |
-| **Phone** | [+91 97032 88210](tel:+919703288210) |
-| **LinkedIn** | [linkedin.com/in/pallasivasai](https://www.linkedin.com/in/pallasivasai/) |
-| **GitHub** | [github.com/psivasai-dev](https://github.com/psivasai-dev) |
-| **Google Cloud Skills Boost** | [Public Profile](https://www.skills.google/public_profiles/79b60659-bb15-42dd-852a-9ba427a0158c) |
+- **Email:** [imsivasai01@gmail.com](mailto:imsivasai01@gmail.com)
+- **LinkedIn:** [linkedin.com/in/pallasivasai](https://www.linkedin.com/in/pallasivasai/)
+- **GitHub:** [github.com/psivasai-dev](https://github.com/psivasai-dev)
+- **Google Cloud Skills Boost:** [View learning profile](https://www.skills.google/public_profiles/79b60659-bb15-42dd-852a-9ba427a0158c)
 
 ---
 
 <div align="center">
 
-### "Learn continuously. Build practically. Improve every day."
+**CLOUD FOUNDATIONS. OPERATIONAL THINKING. SECURITY BY DESIGN.**
 
-**Open to entry-level opportunities in Google Cloud Engineering, Cloud Support, Cloud Operations, and Cloud Infrastructure.**
+*Learning with purpose. Building with discipline. Growing through practice.*
 
 </div>
